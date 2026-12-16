@@ -478,3 +478,17 @@ h3.group {
   .lang, .skip, .top nav { display: none; }
   .year-span { transform: none; }
 }
+
+.mail-tools { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; margin: -1rem 0 2rem; font-size: 0.95rem; }
+.mail-copy {
+  font: inherit; font-weight: 600; color: #000; background: var(--amber);
+  border: 1px solid var(--amber); padding: 0.4rem 0.9rem; cursor: pointer;
+}
+.mail-copy:hover { background: #ffd23f; }
+.toast {
+  position: fixed; left: 50%; bottom: 1.5rem; transform: translateX(-50%);
+  max-width: min(92vw, 34rem); margin: 0; padding: 0.8rem 1.2rem;
+  background: #000; color: #fff; border: 1px solid var(--amber); z-index: 50; text-align: center;
+}
+.toast[hidden] { display: none; }
+@media print { .mail-tools, .toast { display: none; } }

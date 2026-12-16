@@ -56,7 +56,7 @@
           <p class="also" lang="fr">Ouvert aussi à un stage en développement logiciel et web&nbsp;: Java, JavaScript et React, Python, avec tests et intégration continue.</p>
           <p class="also" lang="en">Also open to a software and web development internship: Java, JavaScript and React, Python, with tests and continuous integration.</p>
           <div class="actions">
-            <a class="btn btn-main" href="mailto:mustapha-lotfi.mahi@epitech.eu?subject=Stage%202027"><span lang="fr">Écrire un e-mail</span><span lang="en">Send an email</span></a>
+            <a class="btn btn-main" data-mail href="mailto:mustapha-lotfi.mahi@epitech.eu?subject=Stage%202027"><span lang="fr">Écrire un e-mail</span><span lang="en">Send an email</span></a>
             <a class="btn" data-cv href="cv/MAHI_Mustapha_Lotfi_CV_Cybersecurite.pdf" download><span lang="fr">CV cybersécurité (PDF)</span><span lang="en">Résumé, software development (PDF)</span></a>
           </div>
         </div>
@@ -368,7 +368,12 @@
         <h2 id="contact-h"><span lang="fr">Un stage à proposer&nbsp;?</span><span lang="en">Have an internship to offer?</span></h2>
         <p lang="fr">Je réponds par e-mail. Basé en Moselle, disponible du 5&nbsp;avril au 30&nbsp;juillet 2027.</p>
         <p lang="en">I reply by email. Based in Moselle, France, available from 5&nbsp;April to 30&nbsp;July 2027.</p>
-        <a class="mail" href="mailto:mustapha-lotfi.mahi@epitech.eu?subject=Stage%202027">mustapha-lotfi.mahi@epitech.eu</a>
+        <a class="mail" data-mail href="mailto:mustapha-lotfi.mahi@epitech.eu?subject=Stage%202027">mustapha-lotfi.mahi@epitech.eu</a>
+        <p class="mail-tools">
+          <button type="button" class="mail-copy" data-copy="mustapha-lotfi.mahi@epitech.eu"><span lang="fr">Copier l'adresse</span><span lang="en">Copy the address</span></button>
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mustapha-lotfi.mahi@epitech.eu&amp;su=Stage%202027" target="_blank" rel="noopener"><span lang="fr">Ouvrir dans Gmail</span><span lang="en">Open in Gmail</span></a>
+          <a href="https://outlook.office.com/mail/deeplink/compose?to=mustapha-lotfi.mahi@epitech.eu&amp;subject=Stage%202027" target="_blank" rel="noopener"><span lang="fr">Ouvrir dans Outlook</span><span lang="en">Open in Outlook</span></a>
+        </p>
         <ul class="links">
           <li><a href="https://www.linkedin.com/in/mustapha-lotfi-mahi-020304440/">LinkedIn</a></li>
           <li><a href="https://github.com/mustapha-lotfi">GitHub</a></li>
@@ -389,5 +394,6 @@
   </footer>
 
   <script src="assets/main.js" defer></script>
+  <p class="toast" id="toast" role="status" aria-live="polite" hidden></p>
 </body>
 </html>

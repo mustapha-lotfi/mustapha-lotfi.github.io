@@ -62,4 +62,44 @@
   });
 
   setLang(initialLang(), false);
+
+  // Adresse e-mail : si aucune messagerie ne s'ouvre, on copie l'adresse.
+  const MAIL = "mustapha-lotfi.mahi@epitech.eu";
+  const toast = document.getElementById("toast");
+  let toastTimer;
+  function say(fr, en) {
+    if (!toast) return;
+    toast.textContent = document.documentElement.dataset.lang === "en" ? en : fr;
+    toast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { toast.hidden = true; }, 6000);
+  }
+  function copyMail() {
+    const done = () => say("Adresse copiée : " + MAIL, "Address copied: " + MAIL);
+    const fail = () => say("Adresse : " + MAIL, "Address: " + MAIL);
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(MAIL).then(done, fail);
+      return;
+    }
+    try {
+      const t = document.createElement("textarea");
+      t.value = MAIL; t.style.position = "fixed"; t.style.opacity = "0";
+      document.body.appendChild(t); t.select();
+      const ok = document.execCommand("copy");
+      document.body.removeChild(t);
+      ok ? done() : fail();
+    } catch (e) { fail(); }
+  }
+  document.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", copyMail));
+  document.querySelectorAll("a[data-mail]").forEach((a) => {
+    a.addEventListener("click", () => {
+      let left = false;
+      const mark = () => { left = true; };
+      window.addEventListener("blur", mark, { once: true });
+      document.addEventListener("visibilitychange", mark, { once: true });
+      setTimeout(() => {
+        if (!left) { copyMail(); }
+      }, 1200);
+    });
+  });
 })();
