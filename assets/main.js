@@ -14,7 +14,7 @@
       title: "Mustapha Lotfi MAHI, cybersecurity intern, April to July 2027",
       description: "Second-year student at Epitech Nancy on the security track, looking for a 4-month pentest or SOC internship, or software and web development, from 5 April to 30 July 2027 in Luxembourg or Moselle, France.",
       // Pas de CV cybersécurité en anglais : on propose le CV développement anglais, annoncé comme tel.
-      cv: "cv/MAHI_Mustapha_Lotfi_Resume_Software_EN.pdf",
+      cv: "cv/MAHI_Mustapha_Lotfi_Resume_Cybersecurity_EN.pdf",
     },
   };
 
